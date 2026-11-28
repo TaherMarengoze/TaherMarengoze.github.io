@@ -904,6 +904,30 @@ h1 {
   color: light-dark(#991b1b, #fca5a5);
 }
 
+.form-powered {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  margin: 0.25rem 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.form-powered a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.form-powered a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   margin-top: 3rem;
