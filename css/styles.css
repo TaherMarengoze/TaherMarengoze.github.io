@@ -841,3 +841,193 @@ h1 {
     padding: 2rem;
   }
 }
+
+/* ---------- Print / PDF Export ---------- */
+@page {
+  size: A4;
+  margin: 12mm 14mm;
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background: #ffffff;
+    color: #0c1330;
+    font-size: 0.86rem;
+    line-height: 1.5;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .site-header {
+    position: static;
+    backdrop-filter: none;
+    background: #ffffff;
+    border-bottom: 1px solid #e3e8f5;
+  }
+
+  .header-inner {
+    min-height: 3.25rem;
+  }
+
+  .primary-nav,
+  .theme-toggle,
+  .filter-bar,
+  .skip-link,
+  .footer-top,
+  #skills .section-subtitle,
+  .hero::before,
+  .hero::after,
+  .contact-box::after {
+    display: none !important;
+  }
+
+  .hero {
+    padding-block: 1.25rem 1.5rem;
+  }
+
+  .section {
+    padding-block: 1.25rem;
+  }
+
+  .section-header {
+    margin-bottom: 1rem;
+    break-after: avoid;
+  }
+
+  h1 {
+    font-size: 2.05rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .lead {
+    font-size: 0.96rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-actions {
+    gap: 0.5rem;
+  }
+
+  .btn {
+    padding: 0.5rem 1.1rem;
+    font-size: 0.85rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  .hero-highlights {
+    padding: 1.15rem;
+    box-shadow: none;
+  }
+
+  .stat-list {
+    gap: 0.65rem;
+  }
+
+  .about-grid {
+    gap: 1.25rem;
+    font-size: 0.9rem;
+    break-inside: avoid;
+  }
+
+  #about {
+    break-inside: avoid;
+  }
+
+  #projects {
+    break-before: page;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .project-card,
+  .project-card-featured {
+    padding: 1.15rem 1.25rem;
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .project-card-featured h3 {
+    font-size: 1.25rem;
+  }
+
+  .project-card h3 {
+    font-size: 1.08rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .project-card p {
+    margin-bottom: 0.65rem;
+  }
+
+  .project-highlights {
+    gap: 0.4rem;
+    margin-bottom: 0.75rem;
+  }
+
+  #skills {
+    break-before: page;
+    break-inside: avoid;
+  }
+
+  .skills-grid,
+  .practices-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+
+  .skill-card,
+  .practice-card {
+    padding: 1rem 1.15rem;
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .practice-card::before {
+    font-size: 1.35rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .skill-card[hidden] {
+    display: block !important;
+  }
+
+  .eyebrow,
+  .practice-card::before {
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    color: #4f46e5;
+  }
+
+  .contact-box {
+    padding: 1.35rem 1.75rem;
+    break-inside: avoid;
+    background: #3730a3 !important;
+    color: #ffffff !important;
+    box-shadow: none;
+  }
+
+  .site-footer {
+    margin-top: 1rem;
+    padding-block: 1rem;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
